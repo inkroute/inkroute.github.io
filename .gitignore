@@ -1,0 +1,35 @@
+# Python (if any local scripts are used)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bundler / Ruby
+.bundle/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Jekyll build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# JavaScript dependencies/logs
+node_modules/
+npm-debug.log*
+
+# Local environment files
+.env
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS cruft
+.DS_Store
+Thumbs.db

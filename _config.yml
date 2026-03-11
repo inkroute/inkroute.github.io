@@ -1,0 +1,31 @@
+title: inkroute
+description: i2p | privacy | static sites | local-first software
+baseurl: ""
+url: "https://inkroute.github.io"
+lang: en
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Exclude files from build
+exclude:
+  - README.md
+  - node_modules
+  - .git
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+
+plugins: []
+
+# Simpler permalink — avoids double slashes when no category is set
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      author: inkroute
